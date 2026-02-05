@@ -12,7 +12,7 @@ type Category = {
 const CATEGORIES: Category[] = [
   {
     id: 1,
-    name: "Headphone",
+    name: "Headphones",
     image: "headphone.avif",
     slug: "electronics",
   },
